@@ -3,6 +3,36 @@ export default function ProjectsPage() {
     <main className="mx-auto max-w-3xl px-6 py-24">
       <h1 className="text-3xl font-semibold tracking-tight">Projects</h1>
 
+      {/* TransJAX */}
+      <section className="mt-12">
+        <h2 className="text-xl font-medium">TransJAX</h2>
+        <p className="mt-2 text-sm text-zinc-600">
+          Open-source module to convert Climate Models from Fortran to Python JAX
+        </p>
+        <p className="mt-4 text-zinc-700 leading-7">
+          A PyPI published module to aid in climate modeling and weather prediction by taking
+          advantage of GPU-acceleration simulation. It converts legacy Fortran Community
+          Land Models to Python JAX to take advantage of developments in the field of ML.
+        </p>
+        <ul className="mt-4 space-y-2 text-zinc-700">
+          <li>• The workflow performs a static analysis of the Fortran code to build a call and dependency graph.</li>
+          <li>• It uses Claude to translate the code into Python using a set of requirements.</li>
+          <li>• Finally, it generates Pytest suites and runs them on the translated code to validate correctness.</li>
+        </ul>
+        <p className="mt-4 text-sm text-zinc-600">
+          Tech: Claude, MCP, Pytest, PyPI, Python, JAX, Fortran, Land Models
+        </p>
+        <p className="mt-4 text-sm">
+          <a
+            href="https://github.com/AyaLahlou/TransJAX"
+            target="_blank"
+            className="underline"
+          >
+            View on GitHub
+          </a>
+        </p>
+      </section>
+
       {/* Py_FS */}
       <section className="mt-10">
         <h2 className="text-xl font-medium">Py_FS</h2>

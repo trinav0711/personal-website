@@ -26,15 +26,28 @@ export default function ResearchPage() {
           and University of South Carolina, while industry participation is being spearheaded by Google
           and IBM whose focus is to provide their own LLMs and datasets.
         </p>
-        <br></br>
-        <p className="mt-4 text-zinc-700 leading-7">
-          Apart from the work regarding LLM privacy, I am working as an ML Research Assistant at the
-          Department of Earth & Environmental Engineering at Columbia University. I am assisting
-          in the development of a translator for Fortran code of Community Land, Ocean and Atmospheric
-          models to Python JAX for usage of autodiff and other ML techniques in the future. This pipeline
-          will aid development of weather prediction in a better way by understanding the interaction of
-          the biosphere with the atmosphere. The current task focuses on developing a modular package
-          to translate the code, run test suites using pytest, and automatically repairing any failed test.
+        <ul className="mt-4 space-y-4 text-zinc-700">
+          <li> • Collaborating with 2 other students and 3 faculties from Columbia, Wesleyan
+            and University of South Carolina.
+          </li>
+          <li>
+            • Real-time data from industry will be provided by researchers from Google and IBM.
+          </li>
+          <li>
+            • Currently developing a benchmark containing both manually generated and LLM-assisted
+            scenarios to detect compliance of LLMs for finance, healthcare and employment domains.
+          </li>
+          <li>
+            • Next phase of work is to develop counter-factuals and a minimal cause explainer
+            to establish the set of causal factors behind the decision of an LLM.
+          </li>
+          <li>
+            • The final software will auto-detect compliance and reason the set of parameters needed
+            to be changed or tuned in a model, to be used by companies intending to launch new LLM versions.
+          </li>
+        </ul>
+        <p className="mt-4 text-sm text-zinc-600">
+          Tech: Python, MCP, Generative AI, LMStudio, Ollama
         </p>
       </section>
 
