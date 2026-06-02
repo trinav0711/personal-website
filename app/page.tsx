@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-24">
@@ -10,7 +12,7 @@ export default function Home() {
       </p>
 
       <p className="mt-6 text-base leading-7 text-zinc-700">
-        I am a Software Engineer with <b><i>3+ years of experience at Amazon Web Services' Aurora Storage</i></b> team,
+        I am a Software Engineer with <b><i>3+ years of experience at Amazon Web Services&apos; Aurora Storage</i></b> team,
         collaborating on reliability-critical distributed and low-latency database systems. Working for the market leader in
         cloud-native relational databases, I was part of a full-service team responsible for
         developing features while maintaining them in real-time via taking part in
@@ -42,30 +44,30 @@ export default function Home() {
       </p>
 
       <div className="mt-8 flex flex-wrap gap-6 text-sm font-medium">
-        <a
+        <Link
           href="/resume"
           className="hover:underline"
         >
           Resume
-        </a>
-        <a
+        </Link>
+        <Link
           href="/experience"
           className="hover:underline"
         >
           Experience
-        </a>
-        <a
+        </Link>
+        <Link
           href="/projects"
           className="hover:underline"
         >
           Projects
-        </a>
-        <a
+        </Link>
+        <Link
           href="/research"
           className="hover:underline"
         >
           Research
-        </a>
+        </Link>
         <a
           href="https://github.com/trinav0711"
           target="_blank"

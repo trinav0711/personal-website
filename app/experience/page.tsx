@@ -13,7 +13,7 @@ export default function ExperiencePage() {
         </p>
 
         <p className="mt-4 text-zinc-700 leading-7">
-          Worked on AWS Aurora Storage's distributed database storage systems with a focus
+          Worked on AWS Aurora Storage&apos;s distributed database storage systems with a focus
           on durability, availability, and customer-impacting reliability. Part of storage management team
           responsible for maintaining and improving database storage in all AWS regions across the globe.
           Joined initially as a Software Development Engineer, and was promoted in October 2024 to reward
@@ -22,7 +22,7 @@ export default function ExperiencePage() {
 
         <ul className="mt-4 space-y-2 text-zinc-700">
           <li>
-            • Solely owned and built Aurora's primary QA infrastructure from scratch to build customer trust
+            • Solely owned and built Aurora&apos;s primary QA infrastructure from scratch to build customer trust
             and create an environment as close to production as possible.
             Since 2023, all features in Aurora
             storage were validated by this framework before being released into production. I designed and
@@ -44,13 +44,13 @@ export default function ExperiencePage() {
           <li>
             • Implemented enhancement to existing peer-to-peer replication code to smartly detect
             performance degradation of database nodes and ensure replacement workflows activate immediately.
-            The work led to a 15% decrease in chances of customer's distributed database going down.
+            The work led to a 15% decrease in chances of customer&apos;s distributed database going down.
           </li>
           <li>
             • Scrutinized the annual capital expenditure of the team to identify database nodes operating
             on old infrastructure and working below expected capacity. Led a team to automate workflows to remove
             old nodes and replace them with newer hardware which use less electricity and have greater efficiency.
-            The project decreased the team's next capital expenditure bill by 15%.
+            The project decreased the team&apos;s next capital expenditure bill by 15%.
           </li>
           <li>
             • Mentored an intern for a period of six months to guide development of an improvement in the
