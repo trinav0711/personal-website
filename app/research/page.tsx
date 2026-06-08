@@ -18,7 +18,7 @@ export default function ResearchPage() {
           Lab at Columbia University. I am working on an NSF-funded project focused on compliance
           auditing of LLMs using Causal Inference and Explainable AI techniques. The primary goal is
           to check adherence of modern and upcoming LLMs to data privacy laws across the globe, such as GDPR,
-          EU AI Act, Colorado AI Act, amongst others. These laws build upon FIPPs and OECD's purpose limitation
+          EU AI Act, Colorado AI Act, amongst others. These laws build upon FIPPs and OECD&apos;s purpose limitation
           and data minimization guidelines. The current task focuses on building a benchmark to audit
           the current open-source LLMs against both real-world and synthetically generated datasets in the
           Finance, Employment and Healthcare domains, providing counter-factuals and eventually evaluating the
@@ -68,7 +68,7 @@ export default function ResearchPage() {
           <li>
             • Published 9 peer-reviewed research papers with 400+ citations in
             areas including cancer detection, stock market prediction, signature verification,
-            social networks' advertising optimization, and image segmentation of brain MRI scans.
+            social networks&apos; advertising optimization, and image segmentation of brain MRI scans.
           </li>
           <li>
             • Presented research findings at multiple international conferences organized by
