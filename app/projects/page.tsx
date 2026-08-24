@@ -10,14 +10,13 @@ export default function ProjectsPage() {
           Open-source module to convert Climate Models from Fortran to Python JAX
         </p>
         <p className="mt-4 text-zinc-700 leading-7">
-          A PyPI published module to aid in climate modeling and weather prediction by taking
-          advantage of GPU-acceleration simulation. It converts legacy Fortran Community
-          Land Models to Python JAX to take advantage of developments in the field of ML.
+          An NSF-funded open-source PyPI module for modernizing climate-model workflows. It translates
+          legacy Fortran land models into Python and JAX, enabling differentiable and GPU-accelerated simulations.
         </p>
         <ul className="mt-4 space-y-2 text-zinc-700">
-          <li>• The workflow performs a static analysis of the Fortran code to build a call and dependency graph.</li>
-          <li>• It uses Claude to translate the code into Python using a set of requirements.</li>
-          <li>• Finally, it generates Pytest suites and runs them on the translated code to validate correctness.</li>
+          <li>• Analyzes Fortran source to construct a call and dependency graph before translation.</li>
+          <li>• Uses Claude Code to produce Python implementations guided by project requirements.</li>
+          <li>• Generates Pytest coverage and executes the tests to check the translated code.</li>
         </ul>
         <p className="mt-4 text-sm text-zinc-600">
           Tech: Claude, MCP, Pytest, PyPI, Python, JAX, Fortran, Land Models
@@ -40,17 +39,13 @@ export default function ProjectsPage() {
           Open-source Feature Selection Library
         </p>
         <p className="mt-4 text-zinc-700 leading-7">
-          An open-source Python library for machine learning research. It contains implementations of
-          all contemporary and renowned nature-inspired feature selection and ML optimization techniques.
+          An open-source Python package for machine learning research that brings together implementations
+          of nature-inspired feature-selection and optimization methods.
         </p>
         <ul className="mt-4 space-y-2 text-zinc-700">
-          <li>• 66+ GitHub stars, 39+ forks.</li>
-          <li>• Used in peer-reviewed research extensively due to the framework being easy to install.</li>
-          <li>• Focus on performance and correctness, while drastically cutting down developer
-            time in algorithm implementation.
-          </li>
-          <li> • Presented by me as a conference paper at Springer and accepted for publication.</li>
-          <li>• Implemented using MATLAB and Python with libraries such as NumPy, SciPy and scikit-learn.</li>
+          <li>• Earned 66+ GitHub stars and 39+ forks, with use by researchers worldwide.</li>
+          <li>• Emphasizes accessible installation, reproducible results, and reduced implementation effort.</li>
+          <li>• Described in a peer-reviewed Springer publication and implemented with Python, MATLAB, NumPy, SciPy, and scikit-learn.</li>
         </ul>
         <p className="mt-4 text-sm text-zinc-600">
           Tech: Python, NumPy, scikit-learn, PyPI
@@ -80,14 +75,12 @@ export default function ProjectsPage() {
           Full-stack Web Application for Columbia students
         </p>
         <p className="mt-4 text-zinc-700 leading-7">
-          A website developed for helping current students at Columbia to discover, review, explore
-          and choose restaurants near the University at Morningside Heights, New York.
+          A full-stack application that helps Columbia students discover and review restaurants around
+          the Morningside Heights campus.
         </p>
         <ul className="mt-4 space-y-2 text-zinc-700">
-          <li>• 500+ users have used the site during the Fall of 2025.</li>
-          <li>• Community-driven website such that users could add reviews of restaurants they tried,
-            mentioning recommended food items and curated trails such as midnight snack places, etc.
-          </li>
+          <li>• Catalogs more than 100 nearby restaurants for searching and discovery.</li>
+          <li>• Supports community reviews, recommended dishes, and curated food trails such as late-night snack routes.</li>
         </ul>
         <p className="mt-4 text-sm text-zinc-600">
           Tech: React, Flask, Python, JavaScript, PostgreSQL, Google Cloud

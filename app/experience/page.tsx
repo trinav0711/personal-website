@@ -3,71 +3,65 @@ export default function ExperiencePage() {
     <main className="mx-auto max-w-3xl px-6 py-24">
       <h1 className="text-3xl font-semibold tracking-tight">Experience</h1>
 
-      {/* AWS SDE II/I */}
+      {/* Sears KAlros */}
       <section className="mt-10">
         <h2 className="text-xl font-medium">
-          Software Development Engineer II/I — AWS Aurora
+          Forward Deployment Engineer Intern - Sears KAlros Applied AI Division
         </h2>
         <p className="mt-2 text-sm text-zinc-600">
-          Amazon Web Services · Jun 2022 - Jul 2025
+          New York, NY · Jun 2026 - Jul 2026
         </p>
 
         <p className="mt-4 text-zinc-700 leading-7">
-          Worked on AWS Aurora Storage&apos;s distributed database storage systems with a focus
-          on durability, availability, and customer-impacting reliability. Part of storage management team
-          responsible for maintaining and improving database storage in all AWS regions across the globe.
-          Joined initially as a Software Development Engineer, and was promoted in October 2024 to reward
-          the work done for customers and the benefit of the team.
+          Contributed to an applied AI customer-support platform by connecting payment and conversational AI workflows to its backend.
+          The work combined a React and Python application with MongoDB to support appliance troubleshooting, repair requests, and replacement orders.
+        </p>
+
+        <ul className="mt-4 space-y-2 text-zinc-700">
+          <li>• Integrated Stripe payments into the customer-support workflow.</li>
+          <li>• Added an MCP-compatible OpenAI chatbot for AI-assisted appliance diagnostics and order handling.</li>
+        </ul>
+
+        <p className="mt-4 text-sm text-zinc-600">
+          Tech: React, Python, MongoDB, Stripe, OpenAI, MCP
+        </p>
+      </section>
+
+      {/* AWS SDE II/I */}
+      <section className="mt-12">
+        <h2 className="text-xl font-medium">
+          Software Development Engineer II/I - AWS Aurora Storage
+        </h2>
+        <p className="mt-2 text-sm text-zinc-600">
+          Bengaluru, India · Jun 2022 - Jul 2025
+        </p>
+
+        <p className="mt-4 text-zinc-700 leading-7">
+          Worked on the AWS Aurora database storage team, building features and supporting production systems for enterprise customers.
+          Started as a Software Development Engineer and advanced to SDE II in October 2024 after taking ownership of QA infrastructure and reliability work.
         </p>
 
         <ul className="mt-4 space-y-2 text-zinc-700">
           <li>
-            • Solely owned and built Aurora&apos;s primary QA infrastructure from scratch to build customer trust
-            and create an environment as close to production as possible.
-            Since 2023, all features in Aurora
-            storage were validated by this framework before being released into production. I designed and
-            built the entire codebase from scratch and was responsible for debugging all failures, while
-            incorporating new features and test cases into the software. The work was presented by me
-            to the Aurora Storage management, and later adopted by every other team in Aurora.
+            • Built and owned high-throughput validation infrastructure for distributed, latency-sensitive systems, reducing live-server deployment time by 70% and leading to adoption across Aurora teams.
           </li>
           <li>
-            • Resolved critical Undo subsystem defects with the backtracking code in MySQL, affecting
-            enterprise customers including Netflix and Paytm. Calculated and ensured refunds for all
-            customers affected by the defect, earning trust of our users. Most of the anomalies were related
-            to improper garbage collection of older logs, bloating customer bills due to extra unnecessary
-            storage being used.
+            • Diagnosed and resolved five critical MySQL undo-log defects affecting Netflix, leading root-cause analysis and customer remediation within seven days.
           </li>
           <li>
-            • Delivered cross-zone replication features for Aurora Graph DB, enabling adoption by
-            enterprise clients such as Disney. Also, implemented more than 15 integration tests for the same.
+            • Worked with three engineers to reduce cross-zone replication latency in Graph DB by 20%, supporting adoption by customers such as Disney.
           </li>
           <li>
-            • Implemented enhancement to existing peer-to-peer replication code to smartly detect
-            performance degradation of database nodes and ensure replacement workflows activate immediately.
-            The work led to a 15% decrease in chances of customer&apos;s distributed database going down.
+            • Improved latency-sensitive C++ code with performance anomaly detection, reducing the likelihood of production downtime by 15%.
           </li>
           <li>
-            • Scrutinized the annual capital expenditure of the team to identify database nodes operating
-            on old infrastructure and working below expected capacity. Led a team to automate workflows to remove
-            old nodes and replace them with newer hardware which use less electricity and have greater efficiency.
-            The project decreased the team&apos;s next capital expenditure bill by 15%.
+            • Reduced annual infrastructure costs by 15% through hardware modernization and removal of unused database nodes.
           </li>
           <li>
-            • Mentored an intern for a period of six months to guide development of an improvement in the
-            inter-node gossip protocol. Due to the success of this task, each database node could now
-            push an additional 20% payload to its peer nodes, ensuring that laggard nodes catch up with
-            new data and logs, thus reducing the probability of a customer losing data.
+            • Mentored an intern for six months and consolidated the resulting work into production, improving database node availability by 20% through lock-free replication and a new gossip protocol.
           </li>
           <li>
-            • Designed and developed multiple Bash scripts to be executed during booting of database nodes
-            to interact with a global server and retrive its metadata information and credentials using
-            session-tokens instead of hardcoded credentials. This ensured adherence to every latest
-            mandated security protocols and advisories at Amazon, increasing security and customer trust.
-          </li>
-          <li>
-            • Conducted 6 interviews for Software Development Engineer and Intern roles, attending
-            meetings with bar raisers and hiring managers, voting and evaluating decisions for the
-            hiring process.
+            • Used session tokens in Linux Bash boot scripts to retrieve metadata from live AWS servers while deploying to more than 100,000 production nodes, maintaining adherence to security requirements.
           </li>
         </ul>
 
@@ -79,30 +73,23 @@ export default function ExperiencePage() {
       {/* AWS Intern */}
       <section className="mt-12">
         <h2 className="text-xl font-medium">
-          Software Development Engineer Intern — AWS Aurora
+          Software Development Engineer Intern - AWS Aurora Storage
         </h2>
         <p className="mt-2 text-sm text-zinc-600">
-          Amazon Web Services · Jun 2021 - Jul 2021
+          Bengaluru, India · Jun 2021 - Jul 2021
         </p>
 
         <p className="mt-4 text-zinc-700 leading-7">
-          Collaborated with senior developers in the AWS Aurora Storage team. The primary project involved
-          building features to cut debugging time of developers in Aurora. The work directly benefited enterprise
-          and small clients by decreasing downtime of their databases. Impressed by the eventual dashboard
-          and log collation funtionalities, the team decided to incorporate the work into the source code, with
-          the features developed being used even today.
+          Built an internal observability tool for the AWS Aurora storage team to bring transaction logs and node metrics together.
+          The project was integrated into production and contributed to a full-time offer.
         </p>
 
         <ul className="mt-4 space-y-2 text-zinc-700">
           <li>
-            • The aim was to dramatically reduce time spent by developers during on-calls to identify
-            patterns in emitted metrics by database nodes, and figure out how to proceed.
+            • Designed a Java tool to collate transaction logs and metrics from live Aurora nodes across 77 AWS zones.
           </li>
           <li>
-            • Designed and implemented a Java-based system to collect logs from 100,000+ Aurora database nodes.
-          </li>
-          <li>
-            • Stored and processed logs using DynamoDB and built a visualization dashboard.
+            • Stored the collected data in DynamoDB and built a dashboard for visualization and operational analysis.
           </li>
           <li>
             • Tool was integrated into production and led to a full-time offer.
@@ -110,29 +97,28 @@ export default function ExperiencePage() {
         </ul>
       </section>
 
-      {/* Teaching Experience */}
+      {/* Teaching Assistant Experience */}
       <section className="mt-12">
         <h2 className="text-xl font-medium">
-          Teaching Assistant II — Columbia University
+          Teaching Assistant II - Columbia University
         </h2>
         <p className="mt-2 text-sm text-zinc-600">
-          Jan 2026 – Present
+          New York, NY · Jan 2026 - May 2026
         </p>
 
         <ul className="mt-4 space-y-2 text-zinc-700">
           <li>
-            • Teaching Assistant II for graduate-level Natural Language Processing for Social Sciences course.
+            • Teaching Assistant II for a graduate-level Natural Language Processing for Social Sciences course.
           </li>
           <li>
-            • Led teaching of coding materials, discussion sections, clarified theoretical concepts, and assisted
-            students with assignments and projects.
+            • Led coding instruction and discussion sections, clarified theoretical concepts, and supported students with assignments and projects.
           </li>
           <li>
-            • Reinforced understanding of Python, PyTorch, scikit-learn, algorithms, probability, statistics,
-            linear algebra, multivariable calculus and applied ML & NLP through hands-on problem solving.
+            • Reinforced Python, PyTorch, scikit-learn, algorithms, probability, statistics, linear algebra, multivariable calculus, and applied ML and NLP through hands-on problem solving.
           </li>
         </ul>
       </section>
+
     </main>
   );
 }

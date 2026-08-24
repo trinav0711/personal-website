@@ -6,48 +6,48 @@ export default function ResearchPage() {
       <p className="mt-6 text-zinc-700 leading-7">
         I have conducted research in machine learning optimization, feature selection, and
         image segmentation, resulting in 9 peer-reviewed publications across IEEE, Springer,
-        and Elsevier journals, amongst others. My current work at Columbia University is at the
-        intersection of Causal Inference and Privacy Laws in the contemporary world to ensure adherence
-        of LLMs to legal frameworks, data management, and building user trust in these technologies.
+        and Elsevier journals, with more than 400 citations. My current work at Columbia focuses on
+        explainable AI and privacy, while a second project applies machine learning tooling to climate simulation.
       </p>
 
       <section className="mt-10">
         <h2 className="text-xl font-medium">Current Research</h2>
         <p className="mt-4 text-zinc-700 leading-7">
           I am currently a Research Assistant at the ARiSE (Advanced Research in Software Engineering)
-          Lab at Columbia University. I am working on an NSF-funded project focused on compliance
-          auditing of LLMs using Causal Inference and Explainable AI techniques. The primary goal is
-          to check adherence of modern and upcoming LLMs to data privacy laws across the globe, such as GDPR,
-          EU AI Act, Colorado AI Act, amongst others. These laws build upon FIPPs and OECD&apos;s purpose limitation
-          and data minimization guidelines. The current task focuses on building a benchmark to audit
-          the current open-source LLMs against both real-world and synthetically generated datasets in the
-          Finance, Employment and Healthcare domains, providing counter-factuals and eventually evaluating the
-          models. Apart from Columbia University, there are academic collaborators from Wesleyan University
-          and University of South Carolina, while industry participation is being spearheaded by Google
-          and IBM whose focus is to provide their own LLMs and datasets.
+          Lab at Columbia University. I am building a compliance benchmark for open-weight and commercial
+          language models using constrained decoding and the PyArg solver. The benchmark uses more than
+          10,000 scenarios to evaluate whether models follow privacy and AI laws and to support explainable analysis.
         </p>
         <ul className="mt-4 space-y-4 text-zinc-700">
           <li> • Collaborating with 2 other students and 3 faculties from Columbia, Wesleyan
             and University of South Carolina.
           </li>
           <li>
-            • Real-time data from industry will be provided by researchers from Google and IBM.
+            • Evaluating models from the Claude, Gemini, and OpenAI families alongside open-weight systems.
           </li>
           <li>
-            • Currently developing a benchmark containing both manually generated and LLM-assisted
-            scenarios to detect compliance of LLMs for finance, healthcare and employment domains.
+            • Constructing more than 10,000 minimal-cause scenarios for privacy and AI-law compliance testing.
           </li>
           <li>
-            • Next phase of work is to develop counter-factuals and a minimal cause explainer
-            to establish the set of causal factors behind the decision of an LLM.
-          </li>
-          <li>
-            • The final software will auto-detect compliance and reason the set of parameters needed
-            to be changed or tuned in a model, to be used by companies intending to launch new LLM versions.
+            • Using XGrammar-based constrained decoding and PyArg to trace the factors behind model behavior.
           </li>
         </ul>
         <p className="mt-4 text-sm text-zinc-600">
-          Tech: Python, MCP, Generative AI, LMStudio, Ollama
+          Tech: Python, XGrammar, PyArg, Generative AI
+        </p>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="text-xl font-medium">Climate Modeling Research</h2>
+        <p className="mt-2 text-sm text-zinc-600">
+          Gentine Lab, Columbia University · Feb 2026 - Jun 2026
+        </p>
+        <p className="mt-4 text-zinc-700 leading-7">
+          Developed an NSF-funded open-source PyPI module that modernizes climate-model workflows by
+          translating Fortran implementations into Python and JAX for differentiable, GPU-accelerated simulation.
+        </p>
+        <p className="mt-4 text-sm text-zinc-600">
+          Tech: Python, JAX, Fortran, PyPI, Pytest
         </p>
       </section>
 
@@ -56,26 +56,18 @@ export default function ResearchPage() {
         <p className="mt-4 text-zinc-700 leading-7">
         I have previously worked as a Research Assistant at the Centre for Microprocessor Applications
         Training and Research (CMATER) lab at Jadavpur University, India during my undergraduate studies.
-        To continue my passion for ML optimization problems, upon request from various journals,
-        I currently review research works to help advancement in this domain. Some salient observations
-        during my time at CMATER are as follows:
+        My work there covered machine learning optimization, stock-market prediction, feature selection,
+        and image segmentation, alongside mentoring students and presenting research at conferences.
         </p>
         <ul className="mt-4 space-y-4 text-zinc-700">
           <li>
-            • Collaborated with 5+ academic researchers while guiding undergraduate
-            and graduate students at the CMATER Lab.
+            • Built an open-source scikit-learn package that has earned 66+ GitHub stars and 39+ forks.
           </li>
           <li>
-            • Published 9 peer-reviewed research papers with 400+ citations in
-            areas including cancer detection, stock market prediction, signature verification,
-            social networks&apos; advertising optimization, and image segmentation of brain MRI scans.
+            • Published nine peer-reviewed papers with more than 400 citations and guided four students.
           </li>
           <li>
-            • Presented research findings at multiple international conferences organized by
-            IEEE and Springer.
-          </li>
-          <li>
-            • Actively involved in helping current university students in the feature selection domain.
+            • Presented findings at three or more conferences and investigated stock prediction, image segmentation, and feature selection.
           </li>
         </ul>
         <p className="mt-4 text-sm text-zinc-600">
