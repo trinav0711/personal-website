@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Trinav Bhattacharyya | Software Engineer",
+  title: "Trinav Bhattacharyya | Software Engineer & AI",
   description:
-    "Personal website of Trinav Bhattacharyya — Software Engineer focused on systems, performance, and ML.",
+    "Software engineer specializing in distributed systems, low-latency C++, and applied AI.",
 };
 
 export default function RootLayout({

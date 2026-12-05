@@ -2,103 +2,90 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="mx-auto max-w-3xl px-6 py-24">
-      <h1 className="text-3xl font-semibold tracking-tight">
-        Trinav Bhattacharyya
-      </h1>
+    <main className="shell page">
+      <section className="hero">
+        <div>
+          <div className="eyebrow">Trinav Bhattacharyya · New York, NY · Open to opportunities</div>
+          <h1>Systems.<br /><span>Intelligence.</span><br />Scale.</h1>
+          <p className="hero-summary">
+            Software engineer and MS CS (ML track) student at Columbia University, graduating in December 2026. I build
+            reliability-critical distributed systems, latency-sensitive C++,
+            and production AI applications.
+          </p>
+          <div className="hero-actions">
+            <Link className="button button-primary" href="/resume">View resume <span>→</span></Link>
+            <a className="button" href="https://github.com/trinav0711" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+            <a className="button" href="https://linkedin.com/in/trinavb" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+          </div>
+        </div>
+        <aside className="hero-terminal" aria-label="Candidate profile">
+          <div className="terminal-bar">
+            <span className="terminal-dot" /><span className="terminal-dot" /><span className="terminal-dot" />
+          </div>
+          <div className="terminal-content">
+            <div className="terminal-row"><span>status</span><strong>STEM OPT starting 01/18/2027</strong></div>
+            <div className="terminal-row"><span>degree</span><strong>MS CS (ML) · 2026</strong></div>
+            <div className="terminal-row"><span>core</span><strong>C++ / Java / Python</strong></div>
+            <div className="terminal-row"><span>systems</span><strong>distributed / low-latency</strong></div>
+            <div className="terminal-row"><span>cloud</span><strong>AWS / GCP</strong></div>
+            <div className="terminal-row"><span>agents</span><strong>Claude Code / Codex</strong></div>
+            <div className="terminal-row"><span>research</span><strong>AI / security / XAI</strong></div>
+          </div>
+        </aside>
+      </section>
 
-      <p className="mt-2 text-lg text-zinc-600">
-        Software Engineer · Quantitative Developer · Distributed & Low-Latency
-        Systems · AI/ML
-      </p>
+      <section className="section">
+        <div className="section-heading">
+          <div>
+            <div className="eyebrow">Role fit</div>
+            <h2>Built across the stack</h2>
+          </div>
+        </div>
+        <div className="role-grid">
+          <article className="role-card">
+            <span className="role-index">01 / 03</span>
+            <h3>Quantitative Developer</h3>
+            <p>Low-latency C++, concurrency, distributed databases, performance anomaly detection, and Linux production systems.</p>
+            <div className="role-tags"><span className="tag">C++</span><span className="tag">Linux</span><span className="tag">Concurrency</span></div>
+          </article>
+          <article className="role-card">
+            <span className="role-index">02 / 03</span>
+            <h3>Software Engineer / Full-Stack</h3>
+            <p>Five years of systems, reliability, and ownership experience across AWS Aurora, databases, observability, and cloud infrastructure.</p>
+            <div className="role-tags"><span className="tag">Java</span><span className="tag">Distributed systems</span><span className="tag">AWS</span></div>
+          </article>
+          <article className="role-card">
+            <span className="role-index">03 / 03</span>
+            <h3>AI / ML Engineer</h3>
+            <p>LLM agents, causal reasoning, constrained decoding, GPU training, scientific ML, and end-to-end Python applications.</p>
+            <div className="role-tags"><span className="tag">PyTorch</span><span className="tag">CUDA</span><span className="tag">LLMs</span></div>
+          </article>
+        </div>
+      </section>
 
-      <p className="mt-6 text-base leading-7 text-zinc-700">
-        Software Engineer with 3+ years of experience building and operating
-        reliability-critical, distributed, and latency-sensitive systems at
-        AWS Aurora. Promoted to SDE II for ownership of Aurora QA
-        infrastructure and customer-impacting production reliability work.
-        Experienced in C++, Java, Python, Linux, distributed databases,
-        concurrency, and performance optimization.
-      </p>
+      <section className="section">
+        <div className="section-heading">
+          <div>
+            <div className="eyebrow">Selected metrics</div>
+            <h2>Impact, at a glance</h2>
+          </div>
+        </div>
+        <div className="stat-grid">
+          <article className="stat-card"><span className="stat-value">70%</span><span className="stat-label">deployment time reduction at AWS Aurora</span></article>
+          <article className="stat-card"><span className="stat-value">100K+</span><span className="stat-label">production nodes reached by secure deployment tooling</span></article>
+          <article className="stat-card"><span className="stat-value">400+</span><span className="stat-label">citations across 9 peer-reviewed publications</span></article>
+          <article className="stat-card"><span className="stat-value">ICML 2026</span><span className="stat-label">co-authored paper at the AI4Law workshop</span></article>
+        </div>
+      </section>
 
-      <p className="mt-6 text-base leading-7 text-zinc-700">
-        Most recently, I worked in the Applied AI division at Sears, where I
-        integrated Stripe payments and an MCP-compatible OpenAI chatbot into a
-        React, Python, and MongoDB customer-support platform for AI-driven
-        appliance diagnostics, repairs, and replacement orders.
-      </p>
-
-      <p className="mt-6 text-base leading-7 text-zinc-700">
-        I am currently pursuing an MS in Computer Science at{" "}
-        <b>Columbia University</b>, specializing in Machine Learning and
-        Artificial Intelligence, with an expected graduation in December 2026.
-        My coursework includes Machine Learning, NLP, Advanced C++, Algorithms,
-        Security, and Probability & Statistics.
-      </p>
-
-      <p className="mt-6 text-base leading-7 text-zinc-700">
-        My current research at Columbia's ARiSE Lab focuses on AI compliance,
-        privacy, and Explainable AI. I am developing a constrained-decoding
-        benchmark with 10,000+ scenarios to evaluate whether contemporary LLMs
-        adhere to AI and privacy regulations. Previously, I worked on
-        NSF-funded scientific machine learning research involving
-        GPU-accelerated and differentiable simulations with Python and JAX.
-      </p>
-
-      <p className="mt-6 text-base leading-7 text-zinc-700">
-        Earlier in my research career, I developed open-source machine
-        learning software and published 9 peer-reviewed papers with 400+
-        citations across IEEE, Springer, and Elsevier venues.
-      </p>
-
-      <p className="mt-6 text-base leading-7 text-zinc-700">
-        My interests include distributed and low-latency systems, quantitative
-        software engineering, databases, concurrency, AI/ML systems, and
-        security & privacy.
-      </p>
-
-      <div className="mt-8 flex flex-wrap gap-6 text-sm font-medium">
-        <Link href="/resume" className="hover:underline">
-          Resume
-        </Link>
-
-        <Link href="/experience" className="hover:underline">
-          Experience
-        </Link>
-
-        <Link href="/projects" className="hover:underline">
-          Projects
-        </Link>
-
-        <Link href="/research" className="hover:underline">
-          Research
-        </Link>
-
-        <a
-          href="https://github.com/trinav0711"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:underline"
-        >
-          GitHub
-        </a>
-
-        <a
-          href="https://linkedin.com/in/trinavb"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:underline"
-        >
-          LinkedIn
-        </a>
-
-        <a
-          href="mailto:tb3201@columbia.edu"
-          className="hover:underline"
-        >
-          Email
-        </a>
-      </div>
+      <footer className="footer">
+        <span>© 2026 Trinav Bhattacharyya</span>
+        <div className="footer-links">
+          <a href="mailto:tb3201@columbia.edu">Email</a>
+          <a href="https://github.com/trinav0711" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/trinavb" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </footer>
     </main>
   );
 }

@@ -1,88 +1,33 @@
 export default function ResearchPage() {
   return (
-    <main className="mx-auto max-w-3xl px-6 py-24">
-      <h1 className="text-3xl font-semibold tracking-tight">Research</h1>
-
-      <p className="mt-6 text-zinc-700 leading-7">
-        I have conducted research in machine learning optimization, feature selection, and
-        image segmentation, resulting in 9 peer-reviewed publications across IEEE, Springer,
-        and Elsevier journals, with more than 400 citations. My current work at Columbia focuses on
-        explainable AI and privacy, while a second project applies machine learning tooling to climate simulation.
+    <main className="shell page">
+      <div className="eyebrow">Research portfolio</div>
+      <h1 className="page-title">AI systems under<br />real constraints.</h1>
+      <p className="page-intro">
+        Research in AI governance, causal reasoning, scientific machine learning,
+        optimization, and explainable model behavior.
       </p>
-
-      <section className="mt-10">
-        <h2 className="text-xl font-medium">Current Research</h2>
-        <p className="mt-4 text-zinc-700 leading-7">
-          I am currently a Research Assistant at the ARiSE (Advanced Research in Software Engineering)
-          Lab at Columbia University. I am building a compliance benchmark for open-weight and commercial
-          language models using constrained decoding and the PyArg solver. The benchmark uses more than
-          10,000 scenarios to evaluate whether models follow privacy and AI laws and to support explainable analysis.
-        </p>
-        <ul className="mt-4 space-y-4 text-zinc-700">
-          <li> • Collaborating with 2 other students and 3 faculties from Columbia, Wesleyan
-            and University of South Carolina.
-          </li>
-          <li>
-            • Evaluating models from the Claude, Gemini, and OpenAI families alongside open-weight systems.
-          </li>
-          <li>
-            • Constructing more than 10,000 minimal-cause scenarios for privacy and AI-law compliance testing.
-          </li>
-          <li>
-            • Using XGrammar-based constrained decoding and PyArg to trace the factors behind model behavior.
-          </li>
-        </ul>
-        <p className="mt-4 text-sm text-zinc-600">
-          Tech: Python, XGrammar, PyArg, Generative AI
-        </p>
-      </section>
-
-      <section className="mt-10">
-        <h2 className="text-xl font-medium">Climate Modeling Research</h2>
-        <p className="mt-2 text-sm text-zinc-600">
-          Gentine Lab, Columbia University · Feb 2026 - Jun 2026
-        </p>
-        <p className="mt-4 text-zinc-700 leading-7">
-          Developed an NSF-funded open-source PyPI module that modernizes climate-model workflows by
-          translating Fortran implementations into Python and JAX for differentiable, GPU-accelerated simulation.
-        </p>
-        <p className="mt-4 text-sm text-zinc-600">
-          Tech: Python, JAX, Fortran, PyPI, Pytest
-        </p>
-      </section>
-
-      <section className="mt-10">
-        <h2 className="text-xl font-medium">Previous Research</h2>
-        <p className="mt-4 text-zinc-700 leading-7">
-        I have previously worked as a Research Assistant at the Centre for Microprocessor Applications
-        Training and Research (CMATER) lab at Jadavpur University, India during my undergraduate studies.
-        My work there covered machine learning optimization, stock-market prediction, feature selection,
-        and image segmentation, alongside mentoring students and presenting research at conferences.
-        </p>
-        <ul className="mt-4 space-y-4 text-zinc-700">
-          <li>
-            • Built an open-source scikit-learn package that has earned 66+ GitHub stars and 39+ forks.
-          </li>
-          <li>
-            • Published nine peer-reviewed papers with more than 400 citations and guided four students.
-          </li>
-          <li>
-            • Presented findings at three or more conferences and investigated stock prediction, image segmentation, and feature selection.
-          </li>
-        </ul>
-        <p className="mt-4 text-sm text-zinc-600">
-          Tech: Python, NumPy, SciPy, scikit-learn, PyPI, MATLAB, Statistics
-        </p>
-        <p className="mt-4 text-sm">
-          <a
-            href="https://scholar.google.com/citations?user=uuB5LPEAAAAJ"
-            target="_blank"
-            className="underline"
-          >
-            View all research papers
-          </a>
-        </p>
-      </section>
+      <div className="research-grid">
+        <article className="research-card">
+          <div><div className="card-kicker">Jan 2026 - Present</div><div className="meta">ARiSE Lab · Columbia</div></div>
+          <div><h3>AI, Privacy & Causal Reasoning</h3><p>Building a Python-based legal-domain reasoning framework covering 2,000+ scenarios and fine-tuning DeepSeek, Qwen, and Mistral models on NVIDIA CUDA GPUs with GRPO.</p><ul>
+            <li>Co-authored work for AI4Law at ICML 2026 on shadow trading using an event-driven two-stage NLP pipeline.</li>
+            <li>Identified economically linked firms from SEC 10-K filings across 30 M&A events and 217 peer firms.</li>
+          </ul><div className="tags"><span className="tag">Python</span><span className="tag">CUDA</span><span className="tag">GRPO</span><span className="tag">NLP</span><span className="tag">XAI</span></div></div>
+        </article>
+        <article className="research-card">
+          <div><div className="card-kicker">Feb - Jun 2026</div><div className="meta">Gentine Lab · Columbia</div></div>
+          <div><h3>Differentiable Climate Models</h3><p>Developed an NSF-funded open-source PyPI module converting climate-model implementations from Fortran to Python JAX for GPU-accelerated, differentiable simulation.</p><div className="tags"><span className="tag">JAX</span><span className="tag">Fortran</span><span className="tag">Pytest</span><span className="tag">PyPI</span></div></div>
+        </article>
+        <article className="research-card">
+          <div><div className="card-kicker">Jan 2020 - Apr 2022</div><div className="meta">CMATER Lab · Jadavpur University</div></div>
+          <div><h3>Feature Selection & Image Segmentation</h3><p>Published nine peer-reviewed works in IEEE and Elsevier venues with more than 400 citations. Built open-source scikit-learn software and mentored undergraduate researchers.</p><ul>
+            <li>66+ GitHub stars and 39+ forks across the open-source package portfolio.</li>
+            <li>Studied stock prediction, feature selection, optimization, and image segmentation.</li>
+          </ul><div className="tags"><span className="tag">scikit-learn</span><span className="tag">NumPy</span><span className="tag">MATLAB</span><span className="tag">Statistics</span></div></div>
+        </article>
+      </div>
+      <footer className="footer"><span>Google Scholar · 400+ citations</span><a className="text-link" href="https://scholar.google.com/citations?user=uuB5LPEAAAAJ" target="_blank" rel="noreferrer">View publications ↗</a></footer>
     </main>
   );
 }
